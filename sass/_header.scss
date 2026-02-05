@@ -1,0 +1,52 @@
+header{
+    display: flex;
+    align-items: center;
+    padding: 87px 126px;
+    gap: 52px;
+    justify-content: center;
+    .headtext{
+        display: flex;
+        flex-direction: column;
+        gap: 64px;
+        .btns{
+            gap: 22px;
+            display: flex;
+            align-items: center;
+            .video{
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                .orange{
+                    margin-top: -4px;
+                    margin-left: 46px;
+                    position: absolute;
+                }
+            }
+        }
+        .hh1{
+            display: flex;
+           gap: 20px;
+flex-direction: column;      
+  }
+    }
+}
+main{
+    display: flex;
+    align-items: center;
+    gap: 120px;
+    width: 1200px;
+    box-shadow: 4px 1px 22px 2px #6652DA1A;
+height: 128px;
+top: 793px;
+left: 120px;
+opacity: 1;
+border-radius: 15px;
+padding: 33px 44px;
+margin-top: -95px;
+margin-left: 150px;
+.online{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+}

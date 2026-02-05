@@ -1,0 +1,119 @@
+@import 'nav';
+@import 'header';
+@import 'section';
+@import 'button';
+@import 'footer';
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    width: 100%;
+}
+a{
+    text-decoration: none;
+    font-family: Open Sans;
+font-weight: 700;
+font-size: 20px;
+color: #26242E;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+a:hover{
+    color: #666571;
+}
+h1{
+    font-family: Montserrat;
+font-weight: 800;
+font-size: 50px;
+color: #26242E;
+line-height: 60px;
+letter-spacing: 0%;
+text-transform: capitalize;
+
+}
+span{
+    font-family: Montserrat;
+font-weight: 800;
+font-size: 50px;
+color: #FE7244;
+line-height: 60px;
+letter-spacing: 0%;
+text-transform: capitalize;
+
+}
+p{
+    font-family: Open Sans;
+font-weight: 400;
+font-size: 20px;
+color: #4E4D56;
+line-height: 32px;
+letter-spacing: 0%;
+
+}
+h3{
+    font-family: Montserrat;
+font-weight: 600;
+font-size: 22px;
+color: #3D3D3D;
+line-height: 100%;
+letter-spacing: 0%;
+text-transform: capitalize;
+
+}
+h2{
+    font-family: Montserrat;
+font-weight: 700;
+font-size: 38px;
+color: #3D3D3D;
+line-height: 100%;
+letter-spacing: 0%;
+text-transform: capitalize;
+
+}
+.pos1{
+    position: absolute;
+    margin-left: 1060px;
+    margin-top: -230px;
+}
+.pos2{
+    position: absolute;
+    margin-top: 300px;
+    margin-left: 200px;
+}
+.pos3{
+    position: absolute;
+    margin-left: 1040px;
+    margin-top: 500px;
+}
+.pos4{
+    position: absolute;
+    margin-top:-220px;
+    margin-left: 180px;
+}
+h4{
+    font-family: Montserrat;
+font-weight: 600;
+font-size: 20px;
+color: #3D3D3D;
+line-height: 100%;
+letter-spacing: 0%;
+text-transform: capitalize;
+
+}
+h6{
+    font-family: Montserrat;
+font-weight: 500;
+font-size: 16px;
+color: #3D3D3D;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.next{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}

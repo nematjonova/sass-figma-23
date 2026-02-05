@@ -1,0 +1,18 @@
+footer{
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    padding: 50px 120px;
+    .peopl{
+        display: flex;
+        flex-direction: column;
+        gap: 36px;
+    }
+}
+.end{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 36px 125px;
+    background-color: #F5F5F5;
+}
